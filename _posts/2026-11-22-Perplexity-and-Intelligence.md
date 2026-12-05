@@ -35,7 +35,9 @@ Using a fixed code snapshot lets OpenAI compare successive generations even when
 
 *The chart uses release or evaluation dates and values from [OpenAI's interactive figure](https://openai.com/index/perplexity-and-intelligence/#base-model-log-perplexity).*
 
-The plotted loss briefly rises after GPT-4.5, then falls fastest in 2026. OpenAI attributes most of that acceleration to earlier investments in research and compute, with automation contributing a smaller share. Pachocki sees a possible change in 2027 if models begin making fundamental advances in pretraining research itself. He also singles out **0.68–0.70** as a range where further capabilities could emerge. That range is an extrapolation on OpenAI's evaluation, and the historical pairings leave the timing and identity of future capabilities open.
+The plotted loss briefly rises after GPT-4.5, then falls fastest in 2026. OpenAI attributes most of that acceleration to earlier investments in research and compute, with automation contributing a smaller share. The release dates can lag the end of pretraining, though. If that lag shrank, part of the apparent acceleration would come from how the checkpoints are dated. [OpenAI's analysis](https://openai.com/index/perplexity-and-intelligence/) · [METR's analysis of the trend](https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/)
+
+Pachocki sees a possible change in 2027 if models begin making fundamental advances in pretraining research itself. He singles out **0.68–0.70** on OpenAI's evaluation as a forecast range for further capabilities. The historical pairings leave open which capabilities would emerge there and when. The proposal for an industry limit leaves its numerical value for labs to agree on. [Pachocki's forecast and proposal](https://openai.com/index/perplexity-and-intelligence/)
 
 ---
 
@@ -51,9 +53,11 @@ The plotted loss briefly rises after GPT-4.5, then falls fastest in 2026. OpenAI
 
 ## 4. What would justify crossing a limit?
 
-Pachocki proposes that frontier labs agree on an initial development limit using perplexity alongside other measurements. Before crossing it, labs would need to demonstrate a concrete advance in oversight, such as a successor to chain-of-thought monitoring. He also calls for shared standards for evaluating models, stress-testing safety cases and disclosing results. The proposal leaves the numerical limit and the evidence needed to cross it for labs to agree on. [Perplexity and Intelligence](https://openai.com/index/perplexity-and-intelligence/)
+Pachocki proposes that frontier labs agree on an initial development limit using perplexity alongside other measurements. Before crossing it, labs would need to demonstrate a concrete advance in oversight, such as a successor to chain-of-thought monitoring. He also calls for shared standards for evaluating models, stress-testing safety cases and disclosing results. [Perplexity and Intelligence](https://openai.com/index/perplexity-and-intelligence/)
 
 Chain-of-thought monitoring gives a concrete example of why both measurements matter. OpenAI's related study found that models with lower base-model perplexity performed better on tasks without a written reasoning trace. That result suggests a monitor that depends on reading the trace may have less evidence to work with as models improve. A successor would need to show directly that it can detect the behavior of concern under those conditions. [OpenAI's study of chain-of-thought monitorability](https://openai.com/safety-alignment/cot-monitorability-model-lifecycle/)
+
+Jared Kaplan later published Anthropic's own loss curve and compared both labs' finished models on a benchmark aggregate. The follow-up looks at model pairs that a loss-based limit would rank differently from the benchmark aggregate, and at what an independent evaluator would need to test before a lab proceeds. [Why Pretraining Loss Alone Cannot Pace the AI Frontier]({% post_url 2026-12-04-Why-Pretraining-Loss-Alone-Cannot-Pace-the-Frontier %})
 
 ---
 
